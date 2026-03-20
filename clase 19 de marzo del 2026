@@ -1,0 +1,60 @@
+void main() {
+  // Arreglo unidimensional de profesiones
+  List<String> profesiones = [
+    "Médico",
+    "Ingeniero",
+    "Abogado",
+    "Arquitecto",
+    "Enfermero",
+    "Contador",
+    "Psicólogo",
+    "Docente",
+    "Diseñador gráfico",
+    "Programador"
+  ];
+
+  // ── 1. FOR CLÁSICO ──────────────────────────────
+  print("=== FOR CLÁSICO ===");
+  for (int i = 0; i < profesiones.length; i++) {
+    print("Profesión [${i}]: ${profesiones[i]}");
+  }
+
+  // ── 2. FOR...IN (equivalente al for...of en Dart) ─
+  print("\n=== FOR...IN ===");
+  for (String profesion in profesiones) {
+    print("- $profesion");
+  }
+
+  // ── 3. forEach ──────────────────────────────────
+  print("\n=== forEach ===");
+  profesiones.forEach((profesion) {
+    print("• $profesion");
+  });
+
+  // ── 4. WHILE ────────────────────────────────────
+  print("\n=== WHILE ===");
+  int i = 0;
+  while (i < profesiones.length) {
+    print("Posición $i → ${profesiones[i]}");
+    i++;
+  }
+
+  // ── 5. DO...WHILE ───────────────────────────────
+  print("\n=== DO...WHILE ===");
+  int j = 0;
+  do {
+    print("${j + 1}. ${profesiones[j]}");
+    j++;
+  } while (j < profesiones.length);
+}
+```
+
+---
+
+### 📤 Salida esperada (ejemplo del `for` clásico):
+```
+=== FOR CLÁSICO ===
+Profesión [0]: Médico
+Profesión [1]: Ingeniero
+Profesión [2]: Abogado
+...
